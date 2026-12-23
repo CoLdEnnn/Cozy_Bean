@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selenium Practice | Cozy Bean</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="testing.css">
+  <link rel="icon" href="images/coffeebeans.ico" type="image/png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="testing-page">
+  <header class="testing-header">
+    <a href="index.html" class="testing-brand">
+      <img src="images/logo.png" alt="Cozy Bean Logo">
+    </a>
+    <nav class="testing-nav">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="testing.html" class="active">Selenium Practice</a>
+    </nav>
+  </header>
+
+  <main class="testing-container">
+    <section class="testing-intro">
+      <p class="eyebrow">AUTOMATION PRACTICE</p>
+      <h1>Cozy Bean — Selenium Testing</h1>
+      <p>This page contains interactive elements used to demonstrate Selenium waits and ActionChains.</p>
+    </section>
+
+    <section class="test-panel" id="wait-section">
+      <span class="panel-number">01 / WAITS</span>
+      <h2>Wait Testing</h2>
+      <p class="panel-description">Each button adds a result to the page after a short delay. Selenium can wait for that element.</p>
+      <div class="wait-grid">
+        <div class="wait-card">
+          <h3>Implicit Wait</h3>
+          <p>Waits globally when Selenium searches for an element.</p>
+          <button id="implicit-trigger" type="button">Trigger implicit wait</button>
+          <p id="implicit-area" class="result-area" aria-live="polite">Result will appear here.</p>
+        </div>
+        <div class="wait-card">
+          <h3>Explicit Wait</h3>
+          <p>Waits until a specific expected condition becomes true.</p>
+          <button id="explicit-trigger" type="button">Trigger explicit wait</button>
+          <p id="explicit-area" class="result-area" aria-live="polite">Result will appear here.</p>
+        </div>
+        <div class="wait-card">
+          <h3>Fluent Wait</h3>
+          <p>Checks a condition repeatedly with a custom polling interval.</p>
+          <button id="fluent-trigger" type="button">Trigger fluent wait</button>
+          <p id="fluent-area" class="result-area" aria-live="polite">Result will appear here.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="test-panel" id="actions-section">
+      <span class="panel-number">02 / ACTIONCHAINS</span>
+      <h2>Action Testing</h2>
+      <p class="panel-description">Use mouse actions on the coffee card: hover, double-click and right-click.</p>
+      <div class="action-demo">
+        <article class="action-card" id="action-card">
+          <div class="action-card-image">☕</div>
+          <div class="action-card-content">
+            <span class="hover-label" id="hover-label">YOU ARE HOVERING</span>
+            <h3>Caramel Latte</h3>
+            <p>Espresso, steamed milk and caramel.</p>
+            <strong>$4.50</strong>
+          </div>
+        </article>
+        <div class="action-results">
+          <p><strong>Hover:</strong> <span id="hover-result">Not performed</span></p>
+          <p><strong>Double-click:</strong> <span id="double-result">Not performed</span></p>
+          <p><strong>Right-click:</strong> <span id="context-result">Not performed</span></p>
+          <p class="hint">The Python test uses Selenium ActionChains to perform these actions.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="test-panel" id="select-section">
+      <span class="panel-number">03 / SELECT</span>
+      <h2>Select Class</h2>
+      <p class="panel-description">The real price sorting dropdown is already available on the Cozy Bean menu page.</p>
+      <a class="menu-link" href="menu.html">Open Menu and test #priceFilter →</a>
+      <p class="hint">Selenium uses Select(element).select_by_value("low") or select_by_visible_text(...).</p>
+    </section>
+
+    <section class="test-panel report-panel" id="report-section">
+      <span class="panel-number">04 / TEST REPORT</span>
+      <h2>Test Report</h2>
+      <p>Run the Python test file locally. The test runner creates an HTML report in <code>reports/selenium_report.html</code>.</p>
+      <p class="hint">GitHub Pages hosts this website, while Selenium tests run on your computer.</p>
+    </section>
+  </main>
+
+  <footer class="testing-footer">Cozy Bean · Selenium WebDriver Practice</footer>
+  <script src="testing.js" defer></script>
+</body>
+</html>
