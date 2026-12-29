@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cozy Bean — Booking Confirmation</title>
+    <style>
+      body {
+        font-family: Georgia, serif;
+        background: #f6f2eb;
+        color: #3b2a1e;
+        margin: 0;
+        padding: 40px;
+      }
+      .card {
+        max-width: 520px;
+        margin: 0 auto;
+        background: #fffdf9;
+        border: 1px solid #e3d8c6;
+        border-radius: 12px;
+        padding: 28px;
+      }
+      .badge {
+        display: inline-block;
+        padding: 6px 12px;
+        border-radius: 999px;
+        background: #e3f2e6;
+        color: #1f5c2e;
+        font-weight: bold;
+      }
+      a {
+        display: inline-block;
+        margin-top: 20px;
+        color: #6b442a;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div id="booking-status" class="badge">Confirmed</div>
+      <h1>Booking Details</h1>
+      <p><strong>Code:</strong> <span id="booking-code">—</span></p>
+      <p><strong>Guest:</strong> <span id="summary-name">—</span></p>
+      <p><strong>Email:</strong> <span id="summary-email">—</span></p>
+      <p><strong>Date:</strong> <span id="summary-date">—</span></p>
+      <p><strong>Guests:</strong> <span id="summary-guests">—</span></p>
+      <a id="back-to-booking" href="booking.html">Book another table</a>
+    </div>
+    <script src="booking.js"></script>
+  </body>
+</html>
